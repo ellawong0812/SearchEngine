@@ -2,6 +2,7 @@
 
 ## Overview
 This project is a simple web search engine developed using Java. It includes a web interface hosted on an Apache Tomcat server.
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Youtube-green?logo=youtube)](https://youtu.be/7kT7Tma2G3Q)
 
 ## Repository Structure
 ```bash
